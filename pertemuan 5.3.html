@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tabel Mahasiswa</title>
+
+<style>
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: green;
+  color: white;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 600px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  thead tr {
+    display: none;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    padding: 10px;
+  }
+
+  td {
+    position: relative;
+    padding-left: 50%;
+  }
+
+  td::before {
+    position: absolute;
+    left: 10px;
+    font-weight: bold;
+  }
+
+  td:nth-child(1)::before { content: "NIM"; }
+  td:nth-child(2)::before { content: "Nama"; }
+  td:nth-child(3)::before { content: "Jurusan"; }
+  td:nth-child(4)::before { content: "Kelas"; }
+  td:nth-child(5)::before { content: "Alamat"; }
+}
+</style>
+
+</head>
+<body>
+
+<h2>Tabel Mahasiswa</h2>
+
+<table>
+<thead>
+<tr>
+  <th>NIM</th>
+  <th>Nama</th>
+  <th>Jurusan</th>
+  <th>Kelas</th>
+  <th>Alamat</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+  <td>22001</td>
+  <td>Syarif Hidayat</td>
+  <td>Teknik Informatika</td>
+  <td>A</td>
+  <td>Banyuwangi</td>
+</tr>
+
+<tr>
+  <td>22002</td>
+  <td>Andi Saputra</td>
+  <td>Sistem Informasi</td>
+  <td>B</td>
+  <td>Jember</td>
+</tr>
+
+<tr>
+  <td>22003</td>
+  <td>Dewi Lestari</td>
+  <td>Manajemen Informatika</td>
+  <td>A</td>
+  <td>Surabaya</td>
+</tr>
+
+<tr>
+  <td>22004</td>
+  <td>Rizky Pratama</td>
+  <td>Teknik Informatika</td>
+  <td>C</td>
+  <td>Malang</td>
+</tr>
+
+</tbody>
+</table>
+
+</body>
+</html>
